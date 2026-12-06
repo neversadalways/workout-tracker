@@ -32,7 +32,7 @@ export const PLAN: WorkoutDay[] = [
     weekday: 0, // Sunday
     exercises: [
       { id: 'leg-press', name: 'Leg Press', sets: 3, repMin: 6, repMax: 8, increment: 5, main: true },
-      { id: 'romanian-deadlift', name: 'Romanian Deadlift', sets: 3, repMin: 8, repMax: 8, startWeight: 60, increment: 2.5, main: true, backSafety: true },
+      { id: 'romanian-deadlift', name: 'Romanian Deadlift', sets: 3, repMin: 5, repMax: 5, startWeight: 60, increment: 2.5, main: true, backSafety: true },
       { id: 'lying-leg-curl', name: 'Lying Leg Curl', sets: 3, repMin: 8, repMax: 10, startWeight: 25, increment: 2.5 },
       { id: 'leg-extension', name: 'Leg Extension', sets: 3, repMin: 10, repMax: 12, startWeight: 95, increment: 2.5 },
       { id: 'calf-raises', name: 'Calf Raises', sets: 3, repMin: 10, repMax: 12, startWeight: 90, increment: 2.5 },
@@ -58,7 +58,7 @@ export const PLAN: WorkoutDay[] = [
     weekday: 3, // Wednesday
     exercises: [
       { id: 'squat', name: 'Squat', sets: 3, repMin: 5, repMax: 5, startWeight: 75, increment: 2.5, main: true, backSafety: true, targetRpe: 7 },
-      { id: 'trap-bar-deadlift', name: 'Trap Bar Deadlift', sets: 2, repMin: 5, repMax: 5, startWeight: 90, increment: 2.5, main: true, backSafety: true, targetRpe: 7 },
+      { id: 'trap-bar-deadlift', name: 'Trap Bar Deadlift', sets: 2, repMin: 4, repMax: 4, startWeight: 90, increment: 2.5, main: true, backSafety: true, targetRpe: 7 },
       { id: 'hip-thrust', name: 'Hip Thrust', sets: 3, repMin: 8, repMax: 10, increment: 5, main: true },
       { id: 'leg-curl-b', name: 'Seated/Lying Leg Curl', sets: 2, repMin: 10, repMax: 12, increment: 2.5 },
       // Same id as Lower A → shared history & progression.
